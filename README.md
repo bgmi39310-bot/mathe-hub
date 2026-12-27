@@ -10,3 +10,4 @@
 - `kshetramiti-tricks.html` — क्षेत्रमिति की सभी ट्रिक एक जगह
 - `sankhya-paddhati.html` — अध्याय 1: संख्या पद्धति
 - `samuchchay-falan.html` — अध्याय 2: समुच्चय, सम्बन्ध और फलन
+- `bahupad-beejganit.html` — अध्याय 3: बहुपद और बीजगणित
