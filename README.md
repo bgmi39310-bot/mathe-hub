@@ -6,3 +6,4 @@
 - `kshetramiti-1-tribhuj.html` — क्षेत्रमिति भाग 1: त्रिभुज
 - `kshetramiti-2-vritt.html` — क्षेत्रमिति भाग 2: वृत्त
 - `kshetramiti-3-chaturbhuj.html` — क्षेत्रमिति भाग 3: चतुर्भुज और षट्भुज
+- `kshetramiti-4-3d.html` — क्षेत्रमिति भाग 4: 3D आकृतियाँ
