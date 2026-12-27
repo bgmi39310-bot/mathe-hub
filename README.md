@@ -8,3 +8,4 @@
 - `kshetramiti-3-chaturbhuj.html` — क्षेत्रमिति भाग 3: चतुर्भुज और षट्भुज
 - `kshetramiti-4-3d.html` — क्षेत्रमिति भाग 4: 3D आकृतियाँ
 - `kshetramiti-tricks.html` — क्षेत्रमिति की सभी ट्रिक एक जगह
+- `sankhya-paddhati.html` — अध्याय 1: संख्या पद्धति
