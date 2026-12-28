@@ -20,3 +20,6 @@
 - अध्याय 17 सदिश और 3D ज्यामिति: sadish-3d.html
 - अध्याय 11 निर्देशांक ज्यामिति: nirdeshank.html
 - अध्याय 12 त्रिकोणमिति: trikonmiti.html
+- अध्याय 4 समीकरण और असमिका: samikaran.html
+- अध्याय 5 श्रेणी: shreni.html
+- अध्याय 16 कलन: kalan.html
