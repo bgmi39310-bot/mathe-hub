@@ -18,3 +18,5 @@
 - अध्याय 14 सांख्यिकी: sankhyiki.html
 - अध्याय 15 प्रायिकता: prayikta.html
 - अध्याय 17 सदिश और 3D ज्यामिति: sadish-3d.html
+- अध्याय 11 निर्देशांक ज्यामिति: nirdeshank.html
+- अध्याय 12 त्रिकोणमिति: trikonmiti.html
